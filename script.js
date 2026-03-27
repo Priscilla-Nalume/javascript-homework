@@ -1,3 +1,4 @@
+console.log("JS loaded")
 console.log("My name is Priscilla")
 //variables
 // declaring variables uses the var, let or const keywords
@@ -49,3 +50,5 @@ y = "5";
 
 let cars = ["volvo", "toyota", "Benz"];
 console.log(cars);
+
+
