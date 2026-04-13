@@ -102,3 +102,54 @@ function addNumbers(x,y) {
 }
 const sum = addNumbers(4,5)
 console.log(sum)
+
+
+// arrow functions
+// arrow functions are a more concise way to write functions in js
+// they often are used for short, simple functions
+const traditionalFunction = function() {
+    console.log("this is a traditional function");
+
+}
+traditionalFunction();
+
+function anotherTraditionalFunction(){
+    console.log("this is another Traditional function")
+}
+anotherTraditionalFunction();
+
+// arrow function expression
+const arrowfunc = () => {
+    console.log("this is an arrow function")
+}
+arrowfunc();
+
+const add = (a,b) => {
+    console.log(a+b);
+
+}
+add(3,4) 
+
+// JSON(JS OBJECT NOTATION)
+
+// JS object
+const task = {
+    id: 1,
+    title: "complete js assignment",
+    completed: false
+}
+// console.log(task); 
+
+// JSON string
+const taskJSON = JSON.stringify(task);
+console.log(taskJSON);
+
+// parsing JSON string back to js obect
+const parsedTask = JSON.parse(taskJSON)
+console.log(parsedTask);
+
+// local storage
+// storing data in local storage
+localStorage.setItem("Name","Nalume Priscilla");
+const taskFromStorage = localStorage.getItem("task")
+console.log(taskFromStorage);
